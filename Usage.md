@@ -4,7 +4,7 @@ You can access the Versions plugin as a Panel view in the main hamburger menu. T
 
 The version list allows exporting a ZIP file of the version, deploying it to any connected site instance and deleting the version.
 
-![Version List](usage_list.png)
+<img src="usage_list.png" width="960" alt="Version List">
 
 You can create new versions from the current content state at any time using the "Create Version" button above the list of changes at the top.
 
@@ -14,11 +14,11 @@ Creating a new version is only possible if no user has unsaved changes (unless `
 
 Before the version is created, the plugin will display a list of changes included in the version so that you can verify what has changed. You can then give the version a custom label and create the version with the click of a button.
 
-![Version Creation Dialog](usage_create.png)
+<img src="usage_create.png" width="542" alt="Version Creation Dialog">
 
 ## Export to ZIP file
 
-![Version Export Dialog](usage_export.png)
+<img src="usage_export.png" width="370" alt="Version Export Dialog">
 
 Clicking the export button will export a ZIP file with all content files of the selected version and place it in the `media` directory. You can either download the ZIP file directly or copy the URL to the clipboard for sharing.
 
@@ -28,7 +28,7 @@ By creating a `content/.gitattributes` file, you can configure which files are e
 
 ## Deploy a version to the same or a different instance
 
-![Version Deployment Dialog](usage_deploy.png)
+<img src="usage_deploy.png" width="370" alt="Version Deployment Dialog">
 
 After clicking on the deploy button, the plugin will ask you what the deploy destination (any of the configured site instances) should be.
 
@@ -36,7 +36,7 @@ The plugin will verify that the target site does not have any unversioned change
 
 ## Delete a version
 
-![Version Deletion Dialog](usage_delete.png)
+<img src="usage_delete.png" width="370" alt="Version Deletion Dialog">
 
 The delete button will (after confirmation) delete the underlying Git tag of the version, which will make the version disappear from the list in the Panel.
 
