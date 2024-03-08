@@ -1,6 +1,6 @@
-# Versions for Kirby 3 – Documentation
+# Versions for Kirby – Documentation
 
-Welcome to the documentation of the Versions plugin for Kirby 3. The docs will show you how to set up the plugin initially, how to configure common and advanced features and how to use the plugin.
+Welcome to the documentation of the Versions plugin for Kirby. The docs will show you how to set up the plugin initially, how to configure common and advanced features and how to use the plugin.
 
 ## Installation and Setup
 
