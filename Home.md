@@ -24,6 +24,10 @@ You can get started on the [Installation](Installation) page and follow the link
 
 - [Automatic version creation](Automatic-version-creation)
 
+### Troubleshooting
+
+- [Git errors](Git-errors)
+
 ## Usage
 
 Users of the Versions plugin can find instructions on the following page:
